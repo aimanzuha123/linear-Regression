@@ -48,4 +48,4 @@ X_train, X_test, y_train, y_test = train_test_split(
 )
 
 print("Training data:", X_train.shape)
-print("Testing data:", X_test.shape)-
+print("Testing data:", X_test.shape)
